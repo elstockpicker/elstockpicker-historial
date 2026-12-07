@@ -1,6 +1,168 @@
 {
   "version": 1,
-  "generado_utc": "2026-12-05T04:39:21Z",
+  "generado_utc": "2026-12-07T21:55:21Z",
   "resumen": null,
-  "ideas": []
+  "ideas": [
+    {
+      "id": "001",
+      "ticker": "NVDA",
+      "empresa": "NVIDIA Corporation",
+      "sector": "Tecnología de la información",
+      "slug": "nvda",
+      "tesis_una_frase": "La empresa que vende las palas de la fiebre de la inteligencia artificial.",
+      "fecha_publicacion": "2026-12-07",
+      "estado": "EN_ZONA",
+      "zona_compra": {
+        "min": 145.0,
+        "max": 155.0
+      },
+      "valor_estimado": 220.0,
+      "metodo_valuacion": "FCFF",
+      "tasa_descuento": {
+        "nombre": "WACC",
+        "valor": 0.1215
+      },
+      "precio_referencia": {
+        "precio": 138.81,
+        "fecha": "2026-12-04"
+      },
+      "potencial_desde_hoy": 0.5849,
+      "retorno_desde_zona": 0.4194,
+      "entrada": {
+        "fecha": null,
+        "precio": null
+      },
+      "cierre": {
+        "fecha": null,
+        "precio": null,
+        "motivo": null
+      },
+      "ultimo_precio": {
+        "precio": 138.81,
+        "fecha": "2026-12-04"
+      },
+      "retorno_idea": null,
+      "retorno_spy": null,
+      "diferencia_vs_spy": null,
+      "dcf_inverso": [
+        {
+          "variable": "Crecimiento anual de ventas FY2029–FY2036",
+          "implicito": 0.0039,
+          "modelo": 0.0973,
+          "unidad": "decimal",
+          "lectura": "El precio descuenta ventas que crecen 0.4% al año entre FY2029 y FY2036; el modelo usa 9.7%."
+        },
+        {
+          "variable": "Cambio del margen operativo en todos los años (puntos)",
+          "implicito": -0.217,
+          "modelo": 0.0,
+          "unidad": "puntos",
+          "lectura": "El precio descuenta un margen 21.7 puntos más bajo cada año (FY2036: 35.3% en vez de 57.0%)."
+        },
+        {
+          "variable": "WACC (tasa de descuento)",
+          "implicito": 0.1718,
+          "modelo": 0.1215,
+          "unidad": "decimal",
+          "lectura": "El precio equivale a descontar los flujos al 17.18% (el modelo usa 12.15%); con la misma tasa libre de riesgo y prima, es una beta de 2.89 en vez de 1.69."
+        },
+        {
+          "variable": "Años de crecimiento alto (desde el primer año fiscal)",
+          "implicito": 1.8581,
+          "modelo": 20.0,
+          "unidad": "años",
+          "lectura": "El precio descuenta 1.9 años con la ruta de crecimiento del modelo y después 3% para siempre; el modelo usa 20 años (FY2027–FY2046)."
+        }
+      ],
+      "tecnico": {
+        "piso": null,
+        "techo": 192.25,
+        "distancia_piso": null,
+        "distancia_techo": 0.385,
+        "fecha": "2026-12-04"
+      },
+      "textos": {
+        "historia": "Diseña los chips y el software con los que se entrenan y ejecutan casi todos los modelos de inteligencia artificial, y cobra por el sistema completo: chip, red y software.",
+        "por_que_gana": [
+          "Su software (CUDA) es el estándar con el que trabajan millones de desarrolladores: cambiarse a otro proveedor es caro y lento.",
+          "Ofrece el sistema completo, no sólo el chip: conecta miles de procesadores para que trabajen como uno."
+        ],
+        "riesgos": [
+          {
+            "riesgo": "Pocos clientes concentran gran parte de las ventas",
+            "que_vigilamos": "Gasto en centros de datos de los cinco mayores clientes de nube"
+          },
+          {
+            "riesgo": "Chips propios de los clientes y competidores",
+            "que_vigilamos": "Participación de chips internos (Google, Amazon) y de AMD en nuevos proyectos"
+          },
+          {
+            "riesgo": "Presión en margen por el costo de la memoria",
+            "que_vigilamos": "Margen bruto trimestral frente a la guía de la empresa"
+          }
+        ]
+      },
+      "historicos": {
+        "fuente": "SEC EDGAR, 10-K de cada año fiscal (ventas y utilidad de operación reportadas)",
+        "anios": [
+          {
+            "fin": "2017-01-29",
+            "ventas": 6910000000.0,
+            "margen_operativo": 0.2799
+          },
+          {
+            "fin": "2018-01-28",
+            "ventas": 9714000000.0,
+            "margen_operativo": 0.3305
+          },
+          {
+            "fin": "2019-01-27",
+            "ventas": 11716000000.0,
+            "margen_operativo": 0.3247
+          },
+          {
+            "fin": "2020-01-26",
+            "ventas": 10918000000.0,
+            "margen_operativo": 0.2607
+          },
+          {
+            "fin": "2021-01-31",
+            "ventas": 16675000000.0,
+            "margen_operativo": 0.2718
+          },
+          {
+            "fin": "2022-01-30",
+            "ventas": 26914000000.0,
+            "margen_operativo": 0.3731
+          },
+          {
+            "fin": "2023-01-29",
+            "ventas": 26974000000.0,
+            "margen_operativo": 0.1566
+          },
+          {
+            "fin": "2024-01-28",
+            "ventas": 60922000000.0,
+            "margen_operativo": 0.5412
+          },
+          {
+            "fin": "2025-01-26",
+            "ventas": 130497000000.0,
+            "margen_operativo": 0.6242
+          },
+          {
+            "fin": "2026-01-25",
+            "ventas": 215938000000.0,
+            "margen_operativo": 0.6038
+          }
+        ]
+      },
+      "fuentes": [
+        "SEC EDGAR, 8-K presentado 2026-11-17 (resultados del 3T AF2027)",
+        "SEC EDGAR, 10-K de cada año fiscal (ventas y utilidad de operación reportadas)"
+      ],
+      "fecha_corte": "2026-12-04",
+      "commit": "3f138cc1d77752147bf602c967b085319c004429"
+    }
+  ]
 }
