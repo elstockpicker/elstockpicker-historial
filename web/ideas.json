@@ -1,7 +1,11 @@
 {
   "version": 1,
-  "generado_utc": "2026-12-07T21:55:21Z",
-  "resumen": null,
+  "generado_utc": "2026-12-08T08:29:29Z",
+  "resumen": {
+    "retorno_promedio_ideas": 0.0,
+    "retorno_promedio_spy": 0.0,
+    "fecha_corte": "2026-12-07"
+  },
   "ideas": [
     {
       "id": "001",
@@ -26,11 +30,11 @@
         "precio": 138.81,
         "fecha": "2026-12-04"
       },
-      "potencial_desde_hoy": 0.5849,
+      "potencial_desde_hoy": 0.6811,
       "retorno_desde_zona": 0.4194,
       "entrada": {
-        "fecha": null,
-        "precio": null
+        "fecha": "2026-12-07",
+        "precio": 130.87
       },
       "cierre": {
         "fecha": null,
@@ -38,12 +42,12 @@
         "motivo": null
       },
       "ultimo_precio": {
-        "precio": 138.81,
-        "fecha": "2026-12-04"
+        "precio": 130.87,
+        "fecha": "2026-12-07"
       },
-      "retorno_idea": null,
-      "retorno_spy": null,
-      "diferencia_vs_spy": null,
+      "retorno_idea": 0.0,
+      "retorno_spy": 0.0,
+      "diferencia_vs_spy": 0.0,
       "dcf_inverso": [
         {
           "variable": "Crecimiento anual de ventas FY2029–FY2036",
@@ -78,7 +82,7 @@
         "piso": null,
         "techo": 192.25,
         "distancia_piso": null,
-        "distancia_techo": 0.385,
+        "distancia_techo": 0.469,
         "fecha": "2026-12-04"
       },
       "textos": {
@@ -159,10 +163,11 @@
       },
       "fuentes": [
         "SEC EDGAR, 8-K presentado 2026-11-17 (resultados del 3T AF2027)",
-        "SEC EDGAR, 10-K de cada año fiscal (ventas y utilidad de operación reportadas)"
+        "SEC EDGAR, 10-K de cada año fiscal (ventas y utilidad de operación reportadas)",
+        "Precios: Tiingo y yfinance"
       ],
-      "fecha_corte": "2026-12-04",
-      "commit": "3f138cc1d77752147bf602c967b085319c004429"
+      "fecha_corte": "2026-12-07",
+      "commit": "18776c9e2002d382adbac03236d0282c143b5a5e"
     }
   ]
 }
