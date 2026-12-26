@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generado_utc": "2026-12-25T03:18:57Z",
+  "generado_utc": "2026-12-26T03:16:45Z",
   "resumen": {
     "retorno_promedio_ideas": 0.0837,
     "retorno_promedio_spy": 0.0265,
-    "fecha_corte": "2026-12-24"
+    "fecha_corte": "2026-12-25"
   },
   "ideas": [
     {
@@ -43,7 +43,7 @@
       },
       "ultimo_precio": {
         "precio": 141.83,
-        "fecha": "2026-12-24"
+        "fecha": "2026-12-25"
       },
       "retorno_idea": 0.0837,
       "retorno_spy": 0.0265,
@@ -166,7 +166,7 @@
         "SEC EDGAR, 10-K de cada año fiscal (ventas y utilidad de operación reportadas)",
         "Precios: Tiingo y yfinance"
       ],
-      "fecha_corte": "2026-12-24",
+      "fecha_corte": "2026-12-25",
       "commit": "18776c9e2002d382adbac03236d0282c143b5a5e"
     }
   ]
